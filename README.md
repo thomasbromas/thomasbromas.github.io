@@ -2,7 +2,7 @@
 
 Personal published pages and projects.
 
-**Live:** https://thomasbrown-personal.github.io/tb-pages
+**Live:** https://duttonbrown.github.io/tb-pages/
 
 ## Contents
 
