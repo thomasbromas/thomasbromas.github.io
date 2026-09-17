@@ -1,6 +1,6 @@
-# tb-pages
+# Thomas's public pages
 
-> **`tb-pages`** — one domain in Thomas's `~/repos` workspace. **Owns:** Thomas's personal published pages at https://duttonbrown.github.io/tb-pages/ — the public deploy target for `~/repos/thomas`. Personal, not brand-related.
+> **`pages`** — one domain in Thomas's `~/repos` workspace, backed by `thomasbromas/thomasbromas.github.io`. **Owns:** Thomas's personal published pages at https://thomasbromas.github.io/ — the only public deploy target for `~/repos/thomas`. Personal, not brand-related.
 > Master cross-repo rules and area map: `~/repos/CLAUDE.md` (source: `systems/repos-CLAUDE.md`). Keep out-of-scope work in its home repo.
 > **Sync:** `syncpull` at session start · `syncpush` after edits (`dbpush`/`ilypush`, `dbs` status), see `~/repos/SYNC-GUIDE.md`. **Cowork:** Claude edits files but never runs git (it strands `.git/index.lock`); Thomas runs the sync commands.
 
